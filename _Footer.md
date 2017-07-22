@@ -1,3 +1,5 @@
-[:sparkles: Contribute to us](https://github.com/UnityCommunity/UnityLibrary#contribution)
+[:star: Add your own content to wiki](https://github.com/UnityCommunity/UnityLibrary/blob/master/CONTRIBUTING.md#adding-content-to-wiki)
 
-[:fire: Join the Community](https://github.com/UnityCommunity/UnityLibrary#join-the-community)
+[:fire: Contribute to us](https://github.com/UnityCommunity/UnityLibrary#contribution)
+
+[:sparkles: Join the Community](https://github.com/UnityCommunity/UnityLibrary#join-the-community)

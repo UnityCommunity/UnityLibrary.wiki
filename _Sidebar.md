@@ -1,4 +1,4 @@
-# Follow US
+### Follow US
 
 [Slack (Chat)](https://join.slack.com/t/unitylibrary/shared_invite/MjE1MDA2NzExNDEwLTE1MDA0OTE5NzktOGJmYTI0ZDlkNA)
 
